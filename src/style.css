@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; }
+.app { max-width: 480px; margin: 3rem auto; padding: 0 1rem; }
+h1 { color: #22d3ee; }
+form { display: flex; gap: .5rem; margin-bottom: 1rem; }
+input[type='text'], form input { flex: 1; padding: .5rem; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: inherit; }
+button { padding: .5rem .8rem; border: 0; border-radius: 6px; background: #22d3ee; color: #0f172a; cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: .5rem 0; border-bottom: 1px solid #1e293b; }
+li.fait label { text-decoration: line-through; opacity: .6; }
+[role='alert'] { color: #fb7185; }
